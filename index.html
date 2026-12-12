@@ -55,13 +55,14 @@
           <button type="button" class="lang-btn" data-lang="ja" lang="ja">日本語</button>
           <button type="button" class="lang-btn" data-lang="en" lang="en">English</button>
         </p>
-        <!-- アプリのストアへのリンク（Web 版だけに出す） -->
+        <!-- web-only:start アプリのストアへのリンク（Web 版だけ。アプリ向けのビルドでは取り除く） -->
         <p class="store-links">
           <a class="store-link" href="https://play.google.com/store/apps/details?id=jp.techgym.torasan" target="_blank" rel="noopener noreferrer">
             <span class="store-link__icon" aria-hidden="true">▶</span>
             <span><small data-i18n="store.playSmall">アプリ版はこちら</small><strong data-i18n="store.play">Google Play で手に入れる</strong></span>
           </a>
         </p>
+        <!-- web-only:end -->
         <p class="legal">
           <span id="build-info"></span>
           <a href="https://techgym.jp/privacy-policy/" target="_blank" rel="noopener noreferrer" data-i18n="legal.privacy" data-i18n-attr="href:url.privacy">プライバシーポリシー</a>
@@ -222,7 +223,7 @@
     <h2 id="howto-heading" data-i18n="howto.heading">遊び方</h2>
     <ol class="howto">
       <li data-i18n-html="howto.1">あなたは旅商人<strong>風間まこと</strong>。日和町商店街の露店で、<strong>全五幕</strong>の商売に挑みます。</li>
-      <li data-i18n-html="howto.2">各幕に客や騒動が現れます。<strong>3つの口上</strong>から1つを選びましょう<span class="kbd-only">（数字キー1〜3でも選べます）</span>。</li>
+      <li data-i18n-html="howto.2">各幕に客や騒動が現れます。<strong>3つの口上</strong>から1つを選びましょう<span class="kbd-only">（キーボードの数字キー1〜3でも選べます）</span>。</li>
       <li><span data-i18n="howto.3">口上には型があります。</span><br>
         <span class="type type--bluff" data-i18n="type.bluff">大風呂敷</span><span data-i18n="howto.bluff">笑いと売上が大きいが、騒動も増える。</span><br>
         <span class="type type--wit" data-i18n="type.wit">機転</span><span data-i18n="howto.wit">売上と笑いをバランスよく。</span><br>
@@ -231,13 +232,15 @@
         <span class="type type--help" data-i18n="type.help">お助け</span><span data-i18n="howto.help">人情が大きく上がるが、売上を失うことも。</span>
       </li>
       <li data-i18n-html="howto.4">客にはそれぞれ<strong>好きな口上・嫌いな口上</strong>があります。最初は分かりませんが、相性◎や×が出ると<strong>常連帳</strong>に書き込まれ、次からは選択肢に印が付きます。</li>
-      <li data-i18n-html="howto.journey"><strong>旅に出る</strong>：10の町を順番に回り、すべての町を巡ったらフィナーレ（旅の結末）です。町ごとに仕入れ直し、人情（評判）の半分と縁を次の町へ持ち越します。途中でやめても、次は続きから再開できます。Android 版では、広告を見て鍵を開ければ、順番の来ていない町に旅で1回寄り道できます（寄り道は3幕。商売したあとは元の町に戻り、その町に順番が来たら、前回を覚えている人たちとの再訪の場面が待っています）。「商売を始める」は、いまいる町（旅で最後に商売した町）で1日の商売をします。</li>
+      <li data-i18n-html="howto.journey"><strong>旅に出る</strong>：10の町を順番に回り、すべての町を巡ったらフィナーレ（旅の結末）です。町ごとに仕入れ直し、人情（評判）の半分と縁を次の町へ持ち越します。途中でやめても、次は続きから再開できます。アプリ版では、広告を見て鍵を開ければ、順番の来ていない町に旅で1回寄り道できます（寄り道は3幕。商売したあとは元の町に戻り、その町に順番が来たら、前回を覚えている人たちとの再訪の場面が待っています）。「商売を始める」は、いまいる町（旅で最後に商売した町）で1日の商売をします。</li>
       <li data-i18n-html="howto.stock"><strong>仕入れ</strong>：開店前に、予算3,000円で品を3つまで選びます。品ごとに効く口上や相手が違います。</li>
       <li data-i18n-html="howto.momentum"><strong>勢い</strong>：笑いを取るとたまり（最大3）、大風呂敷の売上が伸びます。満タンで大風呂敷を切ると大騒動。正直・お助けに切り替えると、勢いを売上に変えて締められます。</li>
       <li data-i18n-html="howto.5"><strong>大風呂敷を続けると「調子に乗りすぎ」</strong>で騒動が上乗せされます。</li>
       <li data-i18n-html="howto.6">最後に、売上・笑い・人情・騒動のバランスで<strong>結末</strong>が決まります。全5種の結末を集めましょう。</li>
     </ol>
+    <!-- web-only:start -->
     <p class="sheet__muted howto__store"><span data-i18n="store.howto">スマートフォンでは、アプリ版でも遊べます：</span><a href="https://play.google.com/store/apps/details?id=jp.techgym.torasan" target="_blank" rel="noopener noreferrer" data-i18n="store.howtoLink">Android（Google Play）</a></p>
+    <!-- web-only:end -->
     <form method="dialog"><button class="btn btn--primary" value="close" data-i18n="howto.ok">わかった！</button></form>
   </dialog>
 

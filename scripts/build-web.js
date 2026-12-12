@@ -32,6 +32,35 @@ if (mode === 'production') {
     process.exit(1);
   }
 }
+// アプリ（Android / iOS）向けのビルドでは、Web 版だけのもの（他ストアへのリンクなど）を取り除く。
+// 隠すのではなく、アプリに同梱するファイルから消す（App Store の Guideline 5.6 対策）。
+// 印：HTML は <!-- web-only:start --> 〜 <!-- web-only:end -->、JS は // web-only:start 〜 // web-only:end
+if (process.env.APP_BUILD === '1') {
+  const blocks = /[ \t]*(?:<!--\s*web-only:start[\s\S]*?<!--\s*web-only:end\s*-->|\/\/\s*web-only:start[\s\S]*?\/\/\s*web-only:end)[ \t]*\r?\n?/g;
+  for (const file of ['index.html', 'i18n.js']) {
+    const p = path.join(out, file);
+    fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(blocks, ''));
+  }
+  // 取り残しがあればビルドを止める
+  const leftovers = [];
+  const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).forEach(e => {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) return walk(p);
+    const text = fs.readFileSync(p, 'utf8');
+    // 画面に出る文言は index.html と i18n.js にある（ほかのファイルのコメントにある「Google Play」は対象外）
+    const words = ['web-only', 'play.google.com', 'apps.apple.com'];
+    if (['index.html', 'i18n.js'].includes(e.name)) words.push('Google Play', 'App Store');
+    for (const word of words) {
+      if (text.includes(word)) leftovers.push(`${path.relative(out, p)}: ${word}`);
+    }
+  });
+  walk(out);
+  if (leftovers.length) {
+    console.error('アプリ向けのビルドに Web 版だけのものが残っています：\n  ' + leftovers.join('\n  '));
+    process.exit(1);
+  }
+}
+
 fs.writeFileSync(path.join(out, 'ads-config.js'), `// ビルド時に生成\nwindow.AD_MODE = '${mode}';\n`);
 
 // タイトル画面に出すバージョン（CI では VERSION_NAME / VERSION_CODE を使う）
@@ -39,4 +68,4 @@ const version = process.env.VERSION_CODE
   ? `v${process.env.VERSION_NAME || require('../package.json').version} (build ${process.env.VERSION_CODE})`
   : 'dev';
 fs.writeFileSync(path.join(out, 'build-info.js'), `// ビルド時に生成\nwindow.APP_VERSION = '${version}';\n`);
-console.log(`built web assets into www/ (ads: ${mode}, version: ${version})`);
+console.log(`built web assets into www/ (${process.env.APP_BUILD === '1' ? 'app' : 'web'}, ads: ${mode}, version: ${version})`);

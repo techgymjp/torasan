@@ -24,10 +24,12 @@
       "opt.sfx": "効果音",
       "opt.motion": "演出を控えめにする",
       "legal.privacy": "プライバシーポリシー",
+      // web-only:start
       "store.playSmall": "アプリ版はこちら",
       "store.play": "Google Play で手に入れる",
       "store.howto": "スマートフォンでは、アプリ版でも遊べます：",
       "store.howtoLink": "Android（Google Play）",
+      // web-only:end
       "legal.adSettings": "広告の設定",
       "url.privacy": "https://techgym.jp/privacy-policy/",
 
@@ -100,7 +102,7 @@
       "records.townBest": "最高売上 {revenue}",
       "records.townUnseen": "まだ行っていない町",
       "share.journeyText": "『啖呵売！昭和人情商店街』で3つの町を回り、旅の結末「{name}」にたどり着いた！称号は「{title}」、旅の売上{revenue}。",
-      "howto.journey": "<strong>旅に出る</strong>：10の町を順番に回り、すべての町を巡ったらフィナーレ（旅の結末）です。町ごとに仕入れ直し、人情（評判）の半分と縁を次の町へ持ち越します。途中でやめても、次は続きから再開できます。Android 版では、広告を見て鍵を開ければ、順番の来ていない町に旅で1回寄り道できます（寄り道は3幕。商売したあとは元の町に戻り、その町に順番が来たら、前回を覚えている人たちとの再訪の場面が待っています）。「商売を始める」は、いまいる町（旅で最後に商売した町）で1日の商売をします。",
+      "howto.journey": "<strong>旅に出る</strong>：10の町を順番に回り、すべての町を巡ったらフィナーレ（旅の結末）です。町ごとに仕入れ直し、人情（評判）の半分と縁を次の町へ持ち越します。途中でやめても、次は続きから再開できます。アプリ版では、広告を見て鍵を開ければ、順番の来ていない町に旅で1回寄り道できます（寄り道は3幕。商売したあとは元の町に戻り、その町に順番が来たら、前回を覚えている人たちとの再訪の場面が待っています）。「商売を始める」は、いまいる町（旅で最後に商売した町）で1日の商売をします。",
       "stock.lead": "予算の中で、今日の品を3つまで選びましょう。品ごとに効く口上や相手が違います。",
       "stock.budget": "予算 {budget}　残り {left}（{n} / {max} 品）",
       "stock.open": "この品揃えで開店 ▶",
@@ -164,7 +166,7 @@
 
       "howto.heading": "遊び方",
       "howto.1": "あなたは旅商人<strong>風間まこと</strong>。日和町商店街の露店で、<strong>全五幕</strong>の商売に挑みます。",
-      "howto.2": "各幕に客や騒動が現れます。<strong>3つの口上</strong>から1つを選びましょう<span class=\"kbd-only\">（数字キー1〜3でも選べます）</span>。",
+      "howto.2": "各幕に客や騒動が現れます。<strong>3つの口上</strong>から1つを選びましょう<span class=\"kbd-only\">（キーボードの数字キー1〜3でも選べます）</span>。",
       "howto.3": "口上には型があります。",
       "howto.bluff": "笑いと売上が大きいが、騒動も増える。",
       "howto.wit": "売上と笑いをバランスよく。",
@@ -208,10 +210,12 @@
       "opt.sfx": "Sound FX",
       "opt.motion": "Reduce effects",
       "legal.privacy": "Privacy Policy",
+      // web-only:start
       "store.playSmall": "Also available as an app",
       "store.play": "Get it on Google Play",
       "store.howto": "On your phone, you can also play the app version: ",
       "store.howtoLink": "Android (Google Play)",
+      // web-only:end
       "legal.adSettings": "Ad settings",
       "url.privacy": "https://techgym.jp/privacy-policy-en/",
 
@@ -284,7 +288,7 @@
       "records.townBest": "Best sales {revenue}",
       "records.townUnseen": "Not visited yet",
       "share.journeyText": "I traveled through 3 towns in Tankabai! Showa Shopping Street and reached the ending “{name}” — title: “{title}”, journey sales: {revenue}.",
-      "howto.journey": "<strong>Go on a journey</strong>: Visit all 10 towns in order — finish them all for the grand finale. Restock in each town and carry half your Heart (reputation) and your ties to the next. If you stop midway, you'll resume where you left off. On Android, watch an ad to take a 3-act detour to a town ahead of its turn once per journey (afterwards you return to where you were; when that town's turn comes, people who remember you await with new scenes). \"Open for Business\" opens a one-day stall in the town you're in now (the last town you did business in on a journey).",
+      "howto.journey": "<strong>Go on a journey</strong>: Visit all 10 towns in order — finish them all for the grand finale. Restock in each town and carry half your Heart (reputation) and your ties to the next. If you stop midway, you'll resume where you left off. In the app, watch an ad to take a 3-act detour to a town ahead of its turn once per journey (afterwards you return to where you were; when that town's turn comes, people who remember you await with new scenes). \"Open for Business\" opens a one-day stall in the town you're in now (the last town you did business in on a journey).",
       "stock.lead": "Pick up to 3 goods within your budget. Each one helps with different pitches or customers.",
       "stock.budget": "Budget {budget} · Left {left} ({n} / {max} items)",
       "stock.open": "Open with These Goods ▶",

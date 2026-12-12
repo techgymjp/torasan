@@ -316,7 +316,6 @@ body {
 .store-link small { font-size: .72rem; opacity: .85; }
 .store-link strong { font-size: 1rem; }
 .howto__store { margin: 0 0 12px; }
-.is-app .store-links, .is-app .howto__store { display: none; } /* アプリの中では出さない */
 .legal { margin: 10px 0 0; font-size: .82rem; color: var(--ink-soft); }
 .legal a { color: var(--ink-soft); padding: 6px 4px; }
 #build-info:not(:empty) { margin-right: 10px; }
@@ -805,7 +804,6 @@ html[lang="en"] .product::before { content: "Today's Item"; }
 .redo:has(#btn-redo[hidden]) { display: none; }
 
 /* アプリでは数字キーの案内を出さない */
-.is-app .kbd-only { display: none; }
 
 .log {
   background: #fffaf0;

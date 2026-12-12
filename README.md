@@ -221,7 +221,7 @@ Android 版と同じ Capacitor のプロジェクトに `ios/` を足して作�
 
 `vercel.json` で、Vercel が `npm run build` を実行して `www/` を公開するよう設定しています（Android アプリに同梱するのと同じファイルです）。
 
-Web 版のタイトル画面と遊び方には、Google Play のアプリ（https://play.google.com/store/apps/details?id=jp.techgym.torasan ）へのリンクを出します（アプリの中では出しません）。
+Web 版のタイトル画面と遊び方には、Google Play のアプリ（https://play.google.com/store/apps/details?id=jp.techgym.torasan ）へのリンクを出します。アプリの中では「隠す」のではなく、アプリ向けのビルド（`APP_BUILD=1`。`android:sync`・`ios:sync`・`ios:release` と GitHub Actions）で `<!-- web-only:start -->`〜`<!-- web-only:end -->`（JS は `// web-only:start`〜`// web-only:end`）の部分を同梱するファイルから取り除きます。取り残しや他ストアの URL があるとビルドが止まります（App Store の Guideline 5.6「審査中に機能を隠した」対策）。
 
 ## テスト
 

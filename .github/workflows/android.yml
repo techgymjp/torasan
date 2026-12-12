@@ -59,7 +59,7 @@ jobs:
 
       - name: Copy web assets into the Android project
         run: |
-          npm run build
+          APP_BUILD=1 npm run build
           npx cap sync android
 
       - name: Build debug APK
@@ -109,7 +109,7 @@ jobs:
       - name: Switch ads to production for the release build
         if: env.HAS_KEYSTORE == 'true'
         run: |
-          ADMOB_MODE=production npm run build
+          APP_BUILD=1 ADMOB_MODE=production npm run build
           npx cap copy android
 
       - name: Build signed release AAB (Google Play)

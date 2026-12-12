@@ -187,4 +187,5 @@ Secrets 5 つ（`IOS_DIST_CERT_P12_BASE64` / `IOS_DIST_CERT_PASSWORD` / `ASC_KEY
 | App Store の審査で「Xcode が古い」と言われる | Xcode を最新版に更新してから Archive し直す |
 | 自動アップロードの Archive で「Your account has reached the maximum number of certificates」 | 自動署名のまま Archive すると開発用の証明書を新しく作ろうとし、チームの証明書の上限で止まる。`ios-release.yml` では Archive を署名なしで作り、アップロードのときに配布用の証明書で署名している |
 | Actions が成功なのにアップロードされていない | macOS のジョブは `shell: bash` を書かないと pipefail が効かず、`xcodebuild … \| tail` の失敗が成功と表示される。ワークフローの `defaults.run.shell: bash` を消さない。結果はログの「Upload succeeded」で確かめる |
+| 「Guideline 5.6 - Developer Code of Conduct」（審査中に機能を隠した） | アプリで「条件によって見え方が変わる」作りを避ける。Web 版だけの Google Play へのリンクは、CSS で隠さず、アプリ向けのビルド（`APP_BUILD=1`）で同梱ファイルから取り除いている（README の「Web 版の公開」）。新しく Web 版だけのものを足すときは `web-only` の印で囲む |
 | 本番広告とテスト広告の取り違え | App Store 用は必ず `npm run ios:release`。Xcode から実機で試すときは `npm run ios:sync` に戻す |
