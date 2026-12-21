@@ -204,6 +204,8 @@ npm run android:open   # Android Studio で開く
    （ストア掲載情報・スクリーンショット〔紹介文と画像は `store/` に用意済み：`listing-ja.md`・`listing-en.md`・`icon-512.png`・`feature-graphic-*.png`・`screenshots/ja|en/`〕・プライバシーポリシー https://techgym.jp/privacy-policy/ ・コンテンツのレーティング・広告を含む・広告 ID の申告・データセーフティ・ターゲットユーザー 13 歳以上などの入力が必要です）
 5. 公開後、AdMob でアプリを Google Play のストアに紐づける
 
+Google Play のストア画像（15 言語：ja-JP, en-US, es-419, pt-BR, de-DE, fr-FR, it-IT, ko-KR, zh-TW, id, ru-RU, vi, tr-TR, th, ar）は `fastlane/metadata/android/<locale>/images/` にあります（`phoneScreenshots/1.png`〜`8.png` は 1080 × 1920、`featureGraphic.png` は 1024 × 500）。ゲーム画面は ja-JP が日本語版、ほかは英語版。アップロードと審査提出は techgymjp/play-publisher が行います。
+
 アップロード鍵とパスワードは、チャットやリポジトリで共有しないでください。本番の広告を自分でタップしないでください（動作確認は Release の APK で行う）。
 
 ## iOS 版（App Store 配布用）
