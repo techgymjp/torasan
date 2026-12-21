@@ -28,7 +28,8 @@ logic.js            ゲームロジック（DOM非依存・Node でもテスト�
 portrait.js         人物の立ち絵（SVG、4種の表情差分）を生成
 audio.js            音楽・効果音（Web Audio API でその場で合成）
 game.js             画面制御・演出・localStorage への記録・Android 向けの処理
-i18n.js             表示言語（日本語 / 英語）の切り替えと画面の文言
+i18n.js             表示言語（15 言語）の選択と切り替え
+lang/               言語ごとの画面の文言と訳（ja.js・en.js ほか 13 言語）
 ads.js              Google AdMob 広告（Android アプリのみ）
 ads-config.js       広告のモード（test / production。ビルド時に生成し直す）
 build-info.js       タイトル画面に出すバージョン（ビルド時に生成し直す）
@@ -36,7 +37,6 @@ icon.svg            Web 版のアイコン（assets/ に Android 用のアイコ
 data/characters.js  登場人物（性格・相性・外見）
 data/events.js      イベント10種（発生条件・会話・選択肢・効果量）
 data/endings.js     エンディング5種（判定順・条件・称号）
-data/en.js          人物・イベント・結末の英訳（同じ ID で対応）
 tests/              ロジックの自動テスト
 android/            Android アプリのプロジェクト（Capacitor）
 scripts/            Android に同梱する Web ファイルを www/ にまとめるスクリプト
@@ -98,15 +98,16 @@ scripts/            Android に同梱する Web ファイルを www/ にまと�
 | 4 | 笑い70以上 | 笑いの名人 |
 | 5 | 上記以外 | また明日、旅の空 |
 
-## 英語対応
+## 多言語対応（15 言語）
 
-日本語と英語で遊べます。端末の言語が日本語なら日本語、それ以外は英語で始まり、タイトル画面の「日本語 / English」で切り替えられます（選んだ言語は保存されます）。
+日本語・英語・スペイン語（es）・ポルトガル語（pt）・ドイツ語（de）・フランス語（fr）・イタリア語（it）・韓国語（ko）・中国語繁体字（zh-TW）・インドネシア語（id）・ロシア語（ru）・ベトナム語（vi）・トルコ語（tr）・タイ語（th）・アラビア語（ar）で遊べます。端末の言語から自動で選び（対応していない言語なら英語。中国語は繁体字、古い Android の「in」はインドネシア語）、タイトル画面の言語メニュー（🌐）で切り替えられます（選んだ言語は保存されます）。
 
-- 画面の文言は `i18n.js`、人物・イベント・結末の文章は `data/en.js` にあります。英訳がない項目は日本語のまま表示されます
-- 英語版のタイトルは「Tankabai! Showa Shopping Street」、通貨は「¥1,500」の形式です
-- シェア文も表示中の言語で作ります（英語のハッシュタグは「#Tankabai」）。プライバシーポリシーは英語版のページ（https://techgym.jp/privacy-policy-en/）を開きます
-- Android の端末が英語のときは、ホーム画面のアプリ名も「Tankabai!」になります
-- テストで、日英の文言のキーがそろっていること、すべての人物・イベント・選択肢・結末に英訳があること、英訳に日本語が残っていないことを確かめています
+- 言語ごとのファイルは `lang/<言語>.js`。画面の文言（`ui`）と、人物・場面・結末・品・町の訳（`data`）が入っています。日本語の原文は `data/*.js`、日本語の画面の文言は `lang/ja.js`。訳がない項目は英語、それもなければ日本語で表示します
+- アラビア語は右から左（`dir="rtl"`）で表示します
+- 日本語以外の訳では、宗教を連想させる表現を避けています（例：光明寺門前町は「古いお堂（ホール）の町」、和尚は「お堂の番人」。お盆の踊りは「夏の踊り」）
+- 通貨はどの言語でも「¥1,500」の形式です。シェア文も表示中の言語で作ります。プライバシーポリシーは日本語以外では英語版のページ（https://techgym.jp/privacy-policy-en/）を開きます
+- Android のアプリ名は `android/app/src/main/res/values-<言語>/strings.xml`（既定は英語の「Street Vendor Sim」、日本語は values-ja）。iOS はトラッキング確認の説明文を `ios/App/App/<言語>.lproj/InfoPlist.strings` に用意しています
+- テストで、全言語の文言のキーと差し込み記号・HTML タグがそろっていること、すべての人物・場面・選択肢・結末に訳があること、英語に宗教を連想させる語がないこと、端末の言語の当てはめを確かめています
 
 ## 結果のシェア
 
@@ -204,7 +205,7 @@ npm run android:open   # Android Studio で開く
    （ストア掲載情報・スクリーンショット〔紹介文と画像は `store/` に用意済み：`listing-ja.md`・`listing-en.md`・`icon-512.png`・`feature-graphic-*.png`・`screenshots/ja|en/`〕・プライバシーポリシー https://techgym.jp/privacy-policy/ ・コンテンツのレーティング・広告を含む・広告 ID の申告・データセーフティ・ターゲットユーザー 13 歳以上などの入力が必要です）
 5. 公開後、AdMob でアプリを Google Play のストアに紐づける
 
-Google Play のストア画像（15 言語：ja-JP, en-US, es-419, pt-BR, de-DE, fr-FR, it-IT, ko-KR, zh-TW, id, ru-RU, vi, tr-TR, th, ar）は `fastlane/metadata/android/<locale>/images/` にあります（`phoneScreenshots/1.png`〜`8.png` は 1080 × 1920、`featureGraphic.png` は 1024 × 500）。ゲーム画面は ja-JP が日本語版、ほかは英語版。アップロードと審査提出は techgymjp/play-publisher が行います。
+Google Play のストア画像（15 言語：ja-JP, en-US, es-419, pt-BR, de-DE, fr-FR, it-IT, ko-KR, zh-TW, id, ru-RU, vi, tr-TR, th, ar）は `docs/store/play/<locale>/` にあります（`screenshots/1.jpg`〜`8.jpg` は 1080 × 1920 で、その言語のゲーム画面と見出し入り。`feature-graphic.png` は 1024 × 500 で、Google Play の登録名入り）。掲載文の案は `docs/store/listings/listings.json`。アップロードと審査提出は techgymjp/play-publisher が行います。
 
 アップロード鍵とパスワードは、チャットやリポジトリで共有しないでください。本番の広告を自分でタップしないでください（動作確認は Release の APK で行う）。
 

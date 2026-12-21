@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Tankabai!</string>
-    <string name="title_activity_main">Tankabai! Showa Shopping Street</string>
+    <string name="app_name">Street Vendor Sim</string>
+    <string name="title_activity_main">Street Vendor Simulator: Japan</string>
 </resources>

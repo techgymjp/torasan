@@ -1716,7 +1716,7 @@
       title: "和尚さんの頼み",
       tier: "normal",
       character: "kakunen",
-      product: { icon: "📿", name: "木の数珠", blurb: "手になじむ素朴な数珠" },
+      product: { icon: "🪵", name: "木の数珠", blurb: "手になじむ素朴な数珠" },
       dialogue: "門前で商いをするなら、参拝の方々に失礼のないようにな。",
       choices: [
         {

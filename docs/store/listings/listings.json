@@ -1,0 +1,231 @@
+{
+  "packageName": "jp.techgym.torasan",
+  "note": "title は Google Play に登録済みの名前のまま（2026-12-21 に公開ページで確認）。shortDescription と fullDescription は案。captions はストアのスクリーンショット（docs/store/play/<locale>/screenshots/1〜8.jpg）の見出し。",
+  "listings": {
+    "ja-JP": {
+      "title": "啖呵売！昭和の商店街を旅する人情喜劇ゲーム",
+      "shortDescription": "昭和の商店街で口上ひとつ。売って笑わせ、最後は人情。10の町をめぐる露店シミュレーション×選択肢ノベル",
+      "fullDescription": "売って笑わせ、失敗して、最後は人情。\n昭和の商店街を舞台にした、口上（こうじょう）で勝負する人情喜劇ゲームです。\n\nあなたは、ちょっと口が達者でお人好しな旅商人「風間まこと」。\n露店の前に現れるお客に、大げさな口上・気の利いた冗談・正直な説明・お世辞・お助け——\n3つの口上から一つを選んで、品物を売り込みましょう。\n\n■ 相手の好みを見抜け\n頑固な時計職人、値切り名人の奥さん、鋭い質問をする子ども、規則に厳しい駐在さん……\nお客にはそれぞれ好きな口上と苦手な口上があります。\n好みを見抜けば「大ウケ！」、外せば「大失敗！」。\n分かった好みは「常連帳」に書き込まれ、次のプレイの手がかりになります。\n\n■ 売上・笑い・人情・騒動\n口上を選ぶたびに、4つのパラメーターが動きます。\n調子に乗りすぎると騒動が大きくなり、商店街は大騒ぎに。\n勢いに乗って稼ぐか、人情を大切にするか。結末はあなたの口上しだいです。\n\n■ 10の町をめぐる旅\n日和町商店街から、峠の茶屋、城下町、縁日でにぎわう町、学生街、温泉町、雪国の朝市、炭坑町、港町、そして島へ。\n町ごとに個性豊かな人たちと、その町だけの場面が待っています。\nすべての町を巡れば、旅のフィナーレ。途中でやめても続きから再開できます。\n\n■ 開店前の仕入れ\n予算の中で品物を選んで、作戦を立ててから開店。\n品によって、効く口上や相手が変わります。\n\n■ 縁と勢い\n口上しだいで町の人と「縁」が結ばれ、あとの場面で思わぬ助けや仕返しが待っています。\nうまい口上が続けば「勢い」がつき、売上がぐんと伸びることも。\n\n■ やり込み要素\n・1日の商売の結末5種と、旅の結末5種を図鑑に記録\n・町ごとに変わる結末の言い回しと称号\n・寄り道した町に戻ると、前回を覚えている人たちとの再訪の場面\n・98の掛け合いの場面と、30人の登場人物\n\n■ こんな人におすすめ\n・昭和レトロや下町人情の物語が好きな人\n・短い時間でサクッと遊べるゲームを探している人\n・選択肢で物語が変わるゲームが好きな人\n\n1回の商売は5幕、数分で遊べます。\n日本語・英語・スペイン語・ポルトガル語・ドイツ語・フランス語・イタリア語・韓国語・中国語（繁体字）・インドネシア語・ロシア語・ベトナム語・トルコ語・タイ語・アラビア語の15言語に対応しています。\n\n※本作は、昭和の映画などに見られる露天商の口上の文化から着想を得たオリジナル作品です。登場人物・団体・台詞はすべて架空のものです。\n※このアプリには広告が含まれます。",
+      "screenshotCaptions": [
+        "口上が決まれば大ウケ！",
+        "3つの口上から選ぶ、選択肢ノベル",
+        "10の町をめぐる旅、全部回ってフィナーレ",
+        "町ごとに個性豊かなお客が待っている",
+        "開店前の仕入れで、お店の作戦を立てよう",
+        "結末で称号を手に入れよう",
+        "常連帳と結末図鑑で、やり込み",
+        "昭和レトロな商店街の人情喜劇ゲーム"
+      ]
+    },
+    "en-US": {
+      "title": "Street Vendor Simulator: Japan",
+      "shortDescription": "Talk customers into buying in a retro Japanese street vendor comedy of 10 towns!",
+      "fullDescription": "Sell, get laughs, mess up — and win them over with heart.\nA retro Showa-era Japanese comedy where your street-stall sales pitch is everything.\n\nYou are Makoto Kazama, a smooth-talking but soft-hearted traveling street vendor.\nWhen customers stop by your stall, choose one of three pitches — a tall tale, a quick wit, honesty, flattery, or a helping hand — and make the sale.\n\n- Read your customers\nA stubborn watchmaker, a champion haggler, a sharp-eyed kid, a by-the-book police officer...\n30 characters, and everyone has pitches they love and pitches they hate.\nGuess right for a big hit; guess wrong for a big flop.\nWhat you learn goes into your Regulars' Book as a hint for next time.\n\n- Sales, Laughs, Heart and Trouble\nEvery pitch moves four meters.\nGet carried away and Trouble grows until the whole street is in an uproar.\nRide your momentum for profit, or put people first? The ending is up to your pitch.\n\n- A journey through 10 towns\nFrom Hiyori-cho Shopping Street to a mountain teahouse inn, a castle town, a town famous for its fairs around an old hall, a student quarter, a hot-spring town, a snowy morning market, a mining town, a harbor — and finally an island.\nVisit the towns in order, each with its own colorful people and scenes, all the way to the grand finale. Stop anytime and pick up where you left off.\n\n- Stock up before opening\nChoose goods within your budget to plan your strategy.\nEach item helps with different pitches and customers.\n\n- Ties and momentum\nYour pitches create ties with townsfolk that pay off — or come back to bite you — later.\nString together good pitches to build momentum and boost your sales.\n\n- Plenty to collect\n- 98 conversation scenes\n- 5 daily endings, with variations and titles for each town\n- 5 journey endings in your ledger\n- Return to a town you detoured to and meet people who remember you\n\nEach day of business is 5 short acts — play in just a few minutes.\nAvailable in Japanese, English and many other languages.\n\nThis is an original work inspired by the culture of street-stall sales talk seen in classic Showa-era films. All characters, organizations and dialogue are fictional.\nThis app contains ads.",
+      "screenshotCaptions": [
+        "Big hit! The whole street laughs",
+        "Pick your sales pitch: 3 choices",
+        "Travel 10 towns to the grand finale",
+        "New town, new colorful customers",
+        "Stock your stall before you open",
+        "Earn a title with every ending",
+        "Track regulars and collect endings",
+        "Retro Showa shopping street comedy"
+      ]
+    },
+    "es-419": {
+      "title": "Vendedor ambulante: Japón",
+      "shortDescription": "Juego de vendedor ambulante en el Japón retro: elige tu labia, vende y haz reír",
+      "fullDescription": "¡Pásenle, pásenle! Eres Makoto Kazama, un vendedor ambulante de pico de oro y corazón blando que recorre el Japón de los años 50 y 60, la nostálgica era Showa. Monta tu puesto en una calle comercial llena de caras conocidas y convence a cada cliente con tu labia.\n\nEn este juego de historias y decisiones, cada acto trae un cliente o un alboroto. Tú eliges una de tres formas de vender: un buen cuentazo, ingenio rápido, honestidad, un halago oportuno o echar la mano. Cada decisión cambia cuatro indicadores: Ventas, Risas, Corazón y Líos. ¿Vendes todo, haces reír a la multitud o te ganas el cariño del barrio?\n\nCARACTERÍSTICAS\n• 98 escenas de comedia con diálogos cortos y llenos de humor\n• 30 personajes con gustos propios: la regateadora, el relojero terco, el niño preguntón, el policía del barrio y muchos más\n• Libreta de clientes: anota qué labia le encanta y cuál odia a cada cliente\n• Racha: encadena risas para vender más… pero si te pasas con los cuentazos, ¡se arma el alboroto!\n• Surte tu puesto antes de abrir: elige hasta 3 productos que ayudan con distintos clientes\n• Lazos entre personajes: los encuentros de hoy pueden volver en un acto posterior\n• Modo viaje: recorre 10 pueblos en orden, del puerto de pescadores a las aguas termales, el paso de montaña, la ciudad castillo, el mercado nevado, el pueblo minero, el barrio estudiantil y una pequeña isla, hasta el gran final\n• 5 finales del día con variaciones en cada pueblo, y 5 finales de viaje\n• Gana títulos y colecciona finales en tu libro de cuentas\n• Disponible en japonés, español y muchos otros idiomas\n\nUn juego de simulación de tienda y vendedor con aire retro, humor cálido y mucho corazón. Partidas cortas, ideales para jugar en cualquier momento.\n\nEste juego es una obra original. Todos los personajes son ficticios. La app contiene anuncios.",
+      "screenshotCaptions": [
+        "¡Exitazo! Tu labia conquista al cliente",
+        "Elige cómo vender: 3 opciones por cliente",
+        "Viaja por 10 pueblos hasta el gran final",
+        "Personajes pintorescos en cada pueblo",
+        "Surte tu puesto antes de abrir",
+        "Cada final te da un título",
+        "Anota gustos de clientes y junta finales",
+        "Comedia retro de tiendas en el Japón Showa"
+      ]
+    },
+    "pt-BR": {
+      "title": "Vendedor de Rua: Japão Retrô",
+      "shortDescription": "Comédia retrô de escolhas: seja um vendedor de rua no Japão dos anos 50 e 60!",
+      "fullDescription": "Bem-vindo à rua comercial da era Showa! Neste jogo de comédia e escolhas, você é Makoto Kazama, um mascate viajante bom de papo e mole de coração, que monta sua banca nas ruas do Japão dos anos 50 e 60.\n\nA cada ato aparece um freguês — ou uma confusão. Uma pechincheira campeã, um relojoeiro teimoso, um garoto que desmascara qualquer desculpa, o dono da banca rival... Escolha uma de três lábias e veja o que acontece. Uma lorota pode arrancar gargalhadas e vendas, mas também trazer encrenca. Franqueza, tiradas espertas, bajulação ou uma mão amiga: cada escolha muda suas Vendas, Risadas, Coração e Encrenca.\n\nCOMO FUNCIONA\n• Cinco tipos de lábia: Lorota, Tirada, Franqueza, Bajulação e Ajuda\n• Embalo: arranque risadas para turbinar as vendas — mas lorota demais vira bagunça\n• Caderno de fregueses: anote do que cada pessoa gosta e o que detesta\n• Abasteça antes de abrir: escolha até 3 mercadorias dentro do orçamento\n• Laços: encontros de um ato podem voltar mais tarde com consequências\n\nCAIA NA ESTRADA\nViaje por 10 cidades em ordem até o grande final: um porto de pescadores, uma cidade de águas termais, uma casa de chá na serra, uma cidade de castelo, uma feira matinal na neve, uma vila mineira, um bairro estudantil, uma ilha onde todo mundo se conhece e muito mais. Leve sua fama e seus laços de cidade em cidade.\n\nCONTEÚDO\n• 98 cenas e 30 personagens com personalidade própria\n• 10 cidades para visitar\n• 5 finais do dia, com variações em cada cidade, e títulos para colecionar\n• 5 finais de viagem\n• Livro-caixa com recordes, finais e o caderno de fregueses\n• Disponível em português, japonês e vários outros idiomas\n\nUm jogo de texto leve, nostálgico e cheio de humor, perfeito para partidas rápidas. Venda, arranque risadas, faça besteira — e conquiste todos no coração.\n\nEste jogo é uma obra original. Todos os personagens são fictícios. O app contém anúncios.",
+      "screenshotCaptions": [
+        "Gargalhada geral na sua banca!",
+        "Jogo de escolhas: qual lábia usar?",
+        "Viaje por 10 cidades até o grande final",
+        "Cada cidade, personagens novos",
+        "Abasteça sua banca antes de abrir",
+        "Finais diferentes, títulos para ganhar",
+        "Anote o gosto de cada freguês",
+        "Comédia retrô de vendedor no Japão"
+      ]
+    },
+    "de-DE": {
+      "title": "Straßenhändler-Sim: Japan",
+      "shortDescription": "Verkaufe mit Witz und Herz: eine Retro-Händlerkomödie mit Entscheidungen",
+      "fullDescription": "Willkommen auf der Einkaufsstraße! In dieser warmherzigen Retro-Komödie bist du Makoto Kazama, ein fahrender Straßenhändler im Japan der 1950er- und 60er-Jahre, der Showa-Zeit. Makoto hat ein flinkes Mundwerk, aber ein weiches Herz – und kann an niemandem in Not vorbeigehen.\n\nSO WIRD GESPIELT\nIn jedem Akt taucht ein Kunde auf – oder es bricht ein Trubel aus. Du wählst einen von drei Verkaufssprüchen – jeder gehört zu einem Typ: Flunkerei, Witz, Ehrlichkeit, Schmeichelei oder Anpacken. Jede Entscheidung verändert vier Werte: Umsatz, Lacher, Herz und Ärger. Erntest du Lacher, baut sich Schwung auf, der deinen Umsatz steigert – doch wer es mit dem Flunkern übertreibt, löst einen Tumult aus!\n\nKUNDEN MIT CHARAKTER\nDie strenge Vorsitzende des Händlervereins, ein sturer Uhrmacher, eine gewiefte Feilscherin, der Rivale vom Nachbarstand, ein neugieriger Nachbarsjunge und viele mehr: Jede Figur hat Sprüche, die sie liebt oder hasst. Volltreffer und Reinfälle landen in deinem Stammkundenbuch, damit du beim nächsten Mal weißt, was ankommt. Begegnungen wirken nach – wer dir heute hilft, taucht später vielleicht wieder auf.\n\nEINKAUFEN UND VERKAUFEN\nVor der Öffnung kaufst du mit deinem Budget bis zu drei Waren ein. Regenbogen-Minzdrops, ein Alles-Öffner oder ein Winkekatzen-Anhänger – jede Ware hilft bei anderen Sprüchen oder Kunden.\n\nEINE REISE DURCH 10 ORTE\nZiehe der Reihe nach durch zehn Orte: vom Fischerhafen über heiße Quellen, einen Bergpass, eine Burgstadt und einen verschneiten Morgenmarkt bis zu einer kleinen Insel, die nur per Fähre erreichbar ist. Dein Ruf und deine Verbindungen reisen mit dir – und am Ende wartet das große Finale.\n\nDAS ERWARTET DICH\n• 98 Szenen voller Wortwitz und Herz\n• 30 Figuren mit eigenen Vorlieben\n• 10 Orte mit eigener Atmosphäre\n• 5 Tagesenden mit Varianten für jeden Ort\n• 5 Reise-Enden und Titel zum Sammeln\n• Auf Japanisch, Deutsch und in vielen weiteren Sprachen spielbar\n\nVerkaufen, Lacher ernten, sich blamieren – und die Leute mit Herz gewinnen. Öffne deinen Stand!\n\nDieses Spiel ist ein Originalwerk. Alle Figuren sind frei erfunden. Die App enthält Werbung.",
+      "screenshotCaptions": [
+        "Volltreffer! Dein Spruch zündet!",
+        "Deine Entscheidung, dein Verkauf",
+        "10 Orte bis zum großen Finale",
+        "Neue Orte, schräge Figuren",
+        "Waren einkaufen, Stand öffnen",
+        "Jedes Ende bringt einen Titel",
+        "Stammkunden & Enden sammeln",
+        "Retro-Händlerkomödie aus Japan"
+      ]
+    },
+    "fr-FR": {
+      "title": "Camelot : simulation au Japon",
+      "shortDescription": "Jeu de marchand rétro au Japon : choisissez vos boniments et faites rire !",
+      "fullDescription": "Bienvenue dans le Japon de l'ère Shōwa, celui des années 1950-60 ! Vous incarnez Makoto, un camelot ambulant beau parleur mais au cœur tendre, qui installe son étal dans les rues commerçantes d'antan.\n\nCe jeu narratif comique à choix multiples vous met aux commandes d'un petit commerce de rue. À chaque acte, un client se présente… ou une pagaille éclate. À vous de choisir l'un des trois boniments proposés : Bobard, Repartie, Franchise, Flatterie ou Coup de main. Chaque choix fait bouger quatre jauges : Ventes, Rires, Cœur et Ennuis.\n\nUN VRAI JEU DE MARCHAND\n• Faites votre stock avant l'ouverture : jusqu'à 3 articles avec votre budget, chacun utile pour certains boniments ou certains clients.\n• Prenez de l'élan en faisant rire la foule… mais attention : trop de bobards d'affilée et c'est l'émeute !\n• Notez les goûts de chaque client dans votre carnet des habitués : qui adore la franchise, qui déteste la flatterie ?\n• Les rencontres créent des liens qui reviennent plus tard dans la journée ou dans le voyage.\n\nUN VOYAGE À TRAVERS 10 VILLES\nPartez de la rue commerçante de Hiyori et parcourez dans l'ordre un port de pêche, une ville thermale, un relais de montagne, une ville-château, un marché du matin enneigé, une cité minière, un quartier étudiant et bien d'autres, jusqu'au grand final sur une petite île. Votre réputation et vos liens vous suivent d'une ville à l'autre.\n\nAU PROGRAMME\n• 98 scènes de dialogue pleines d'humour\n• 30 personnages hauts en couleur : marchandeuse redoutable, artisan têtu, rival de l'étal d'à côté, agent de quartier, gamins malins…\n• 10 villes à visiter\n• 5 fins de journée, avec des variantes propres à chaque ville\n• 5 fins de voyage\n• Des titres à décrocher et un registre pour suivre vos records\n• Disponible en japonais, en français et dans de nombreuses autres langues\n\nUne histoire courte et chaleureuse, des répliques qui claquent et des choix qui comptent : idéal pour une partie rapide dans le métro ou une soirée de comédie rétro. Vendrez-vous tout votre stock, ferez-vous rire tout le quartier ou repartirez-vous les mains vides mais le cœur plein ?\n\nCe jeu est une œuvre originale. Tous les personnages sont fictifs. L'application contient des publicités.",
+      "screenshotCaptions": [
+        "Un boniment, et c'est le carton !",
+        "Trois boniments, un seul choix",
+        "10 villes à parcourir jusqu'au final",
+        "Chaque ville, ses drôles de clients",
+        "Remplissez votre étal avant d'ouvrir",
+        "Décrochez un titre à chaque fin",
+        "Habitués, goûts et fins à collectionner",
+        "Comédie rétro au Japon des années 60"
+      ]
+    },
+    "it-IT": {
+      "title": "Venditore ambulante: Giappone",
+      "shortDescription": "Gioco a scelte comico e retrò: vendi, fai ridere e viaggia nel Giappone Showa!",
+      "fullDescription": "Benvenuto nel Giappone degli anni '50 e '60, l'era Showa! In questo gioco di storie a scelte sei Makoto Kazama, un venditore ambulante dalla parlantina svelta e dal cuore tenero, che non riesce mai a ignorare chi è nei guai.\n\nMonta la tua bancarella nella via dei negozi e affronta clienti di ogni tipo: contrattatrici incallite, bambini svegli, artigiani testardi, rivali di bancarella e poliziotti di quartiere. In ogni atto arriva un cliente o scoppia un trambusto, e tu scegli uno dei tre approcci di vendita.\n\n■ Cinque approcci, quattro indicatori\nFrottola, Battuta, Sincerità, Lusinga o Aiuto: ogni scelta cambia Vendite, Risate, Cuore e Guai. Le frottole fanno vendere e ridere, ma portano guai. La sincerità scalda i cuori, ma frutta meno. Trova il tuo equilibrio!\n\n■ Slancio e putiferio\nOgni risata fa crescere lo slancio e aumenta gli incassi. Ma esagera con le frottole e scoppierà il putiferio!\n\n■ Il quaderno dei clienti\nOgni cliente ha approcci che adora e altri che detesta. Annota i loro gusti nel quaderno e usali la volta successiva.\n\n■ Rifornimento prima di aprire\nScegli la merce con il tuo budget: caramelle, attrezzi, ventagli e altro. Ogni articolo aiuta con approcci o clienti diversi.\n\n■ Un viaggio in 10 città\nDalla via dei negozi a un porto di pescatori, da un paese termale a un borgo con il castello, da una città mineraria a un'isola raggiungibile in traghetto: visita 10 città in ordine fino al gran finale. Reputazione e legami ti seguono di città in città, e chi si ricorda di te ti aspetta con scene nuove.\n\n■ Tanti finali da collezionare\n98 scene, 30 personaggi, 10 città, 5 finali di giornata con varianti per ogni città e 5 finali di viaggio. Ottieni titoli e completa il tuo libro mastro.\n\nUna commedia calda e nostalgica, fatta di battute brevi e giochi di parole, giocabile in giapponese, italiano e molte altre lingue.\n\nQuesto gioco è un'opera originale. Tutti i personaggi sono di fantasia. L'app contiene annunci pubblicitari.",
+      "screenshotCaptions": [
+        "Che colpo! Il cliente è conquistato!",
+        "Scegli come vendere: tre approcci",
+        "Viaggia in 10 città fino al gran finale",
+        "Nuove città, personaggi esilaranti",
+        "Rifornisci la bancarella prima di aprire",
+        "Un finale e un titolo tutto tuo",
+        "Clienti abituali e finali da collezionare",
+        "Commedia retrò nel Giappone dell'era Showa"
+      ]
+    },
+    "ko-KR": {
+      "title": "노점상 시뮬레이터: 쇼와 일본",
+      "shortDescription": "말솜씨로 팔고 웃기는 레트로 노점상 시뮬레이션! 선택지로 펼쳐지는 쇼와 일본 코미디",
+      "fullDescription": "쇼와 시대 일본의 정겨운 상점가. 당신은 말솜씨 좋고 마음 여린 떠돌이 노점상 ‘카자마 마코토’가 되어 노점을 엽니다.\n\n‘탄카바이’란 옛 일본 노점상들이 손님을 끌어모으던 신명 나는 판매 입담을 말합니다. 손님이 찾아오거나 소동이 벌어질 때마다, 세 가지 입담 중 하나를 골라 대응하세요. 팔고, 웃기고, 실수하고 — 마지막엔 인정으로 마음을 얻는 레트로 코미디 장사 게임입니다.\n\n■ 세 가지 선택지로 펼쳐지는 장사 이야기\n하루 장사는 5막. 막마다 흥정의 달인, 고집쟁이 장인, 날카로운 동네 꼬마, 라이벌 노점 주인 등 다양한 손님이 등장합니다. 입담에는 허풍·재치·정직·아부·도움의 다섯 종류가 있고, 고른 입담에 따라 매상·웃음·인정·말썽 네 가지 수치가 변합니다.\n\n■ 기세와 단골 수첩\n웃음을 얻으면 기세가 쌓이고 허풍 매상이 늘어납니다. 하지만 기세가 가득 찼을 때 또 허풍을 치면 대소동! 손님마다 좋아하는 입담과 싫어하는 입담이 있어, 궁합이 아주 좋거나 나쁘면 단골 수첩에 기록되고 다음부터 선택지에 표시됩니다. 앞선 만남이 나중 막에서 다시 이어지는 ‘인연’ 시스템도 있습니다.\n\n■ 개점 전 물건 들이기\n정해진 예산 안에서 최대 3개의 물건을 골라 장사를 시작합니다. 무지개 박하사탕, 뭐든지 따개, 행운 고양이 인형 등 물건마다 통하는 입담이나 손님이 달라, 무엇을 들이느냐에 따라 하루가 달라집니다.\n\n■ 10개 마을을 도는 장사 여행\n히요리초 상점가에서 출발해 항구 마을, 온천 마을, 고갯마루 찻집, 성하마을, 눈 내리는 아침 시장, 탄광촌, 학생가, 그리고 연락선으로 건너는 작은 섬까지. 10개 마을을 차례로 돌며 장사하고, 모두 마치면 대단원이 기다립니다. 평판과 인연은 다음 마을로 이어집니다.\n\n■ 풍부한 이야기와 엔딩\n・대화 장면 98가지\n・개성 넘치는 등장인물 30명\n・여행할 수 있는 마을 10곳\n・하루 엔딩 5종(마을마다 다른 버전 포함)\n・여행 엔딩 5종\n엔딩마다 칭호를 얻을 수 있고, 모은 엔딩과 기록은 장부에서 확인할 수 있습니다.\n\n■ 이런 분께 추천\n・레트로한 쇼와 일본 분위기를 좋아하는 분\n・가게·장사 시뮬레이션 게임을 좋아하는 분\n・선택지에 따라 결과가 바뀌는 텍스트 스토리 게임을 좋아하는 분\n・짧은 시간에 가볍게 즐길 수 있는 코미디 게임을 찾는 분\n\n한국어와 일본어를 비롯한 다양한 언어를 지원합니다.\n\n※ 이 게임은 오리지널 작품이며, 등장하는 인물은 모두 허구입니다.\n※ 이 앱에는 광고가 포함되어 있습니다.",
+      "screenshotCaptions": [
+        "입담 한 방에 손님이 빵 터진다!",
+        "세 가지 입담 중 하나를 골라 손님을 사로잡자",
+        "10개 마을을 차례로 도는 장사 여행",
+        "마을마다 개성 넘치는 사람들과의 만남",
+        "개점 전, 어떤 물건을 들일지가 장사의 승부",
+        "엔딩마다 얻는 칭호를 모아 보자",
+        "단골 취향과 모은 엔딩을 장부에 기록",
+        "레트로 쇼와 상점가 코미디 장사 게임"
+      ]
+    },
+    "zh-TW": {
+      "title": "叫賣人生：昭和商店街人情喜劇",
+      "shortDescription": "昭和復古商店街的小販劇情遊戲！選擇話術做生意、逗人笑，靠人情收服客人的喜劇。",
+      "fullDescription": "賣東西、逗人笑、捅婁子——最後靠人情收服人心。\n\n《叫賣人生：昭和商店街人情喜劇》是一款以日本昭和時代商店街為舞台的文字選擇式喜劇遊戲。你將扮演能言善道卻心腸軟的走江湖小販「風間誠」，在充滿懷舊氣息的街頭擺攤叫賣。\n\n■ 三種話術，一句定勝負\n每一幕都會出現客人或意外騷動。從三種叫賣話術中選一個，話術類型有吹牛、機智、老實、奉承、幫忙，每種都會改變「營收」「笑聲」「人情」「麻煩」四項數值。說得妙，全場爆笑、商品熱賣；說過頭，就會鬧得天下大亂！\n\n■ 熟客帳：摸清每位客人的喜好\n頑固的鐘錶師傅討厭奉承、殺價高手對划算妙招沒抵抗力、街坊小孩一眼識破大人的藉口……每位客人都有喜歡和討厭的話術。正中下懷或踩到地雷時，都會記進熟客帳，下次就能對症下藥。\n\n■ 氣勢與緣分\n逗人笑就能累積「氣勢」，讓吹牛賺更多——但氣勢全滿時再吹牛，可就要出大事了。你在前幾幕做的選擇也會結下「緣分」，在之後的劇情裡帶來意想不到的回報。\n\n■ 開張前的進貨\n在有限預算內挑選最多3樣商品。七彩薄荷糖、萬能開開器、招財貓擺飾……每樣商品對不同的話術或客人有幫助，進貨策略也是生意經。\n\n■ 走遍10個城鎮的旅程\n從日和町商店街出發，依序走訪港町、溫泉鄉、山口茶屋、城下町、雪國早市、學生街、礦坑町、小島等10個城鎮，最後迎向盛大結局。名聲和緣分會帶到下一站，再次造訪時，記得你的人們會帶著新劇情等著你。\n\n■ 豐富的內容\n・98個對話場景\n・30位個性鮮明的登場人物\n・10個風格各異的城鎮\n・5種每日結局，並有各城鎮專屬的版本\n・5種旅程結局\n・帳簿記錄最高營收、去過的城鎮與收集到的結局\n・支援日文、繁體中文等多種語言\n\n短短一句叫賣，就能看見懷舊街頭的人情百態。適合喜歡劇情選擇、經營模擬、復古日本風情與溫馨喜劇的你。今天，要在哪裡擺攤呢？\n\n※ 本作為原創作品，登場人物、團體與台詞皆為虛構。\n※ 本 App 含有廣告。",
+      "screenshotCaptions": [
+        "大受歡迎！一句叫賣讓客人笑著掏錢",
+        "三種話術任你選，看客人吃哪一套",
+        "依序走訪10個城鎮，迎向盛大結局",
+        "每到新城鎮，都有個性鮮明的居民",
+        "開張前精挑商品，進貨也是生意經",
+        "結局揭曉！贏得屬於你的稱號",
+        "熟客帳記下喜好，收集所有結局",
+        "復古昭和商店街的人情爆笑喜劇"
+      ]
+    },
+    "id": {
+      "title": "Simulator Pedagang Kaki Lima",
+      "shortDescription": "Game cerita pedagang kaki lima: pilih jurus jualan, bikin pembeli tertawa!",
+      "fullDescription": "Jualan, bikin ketawa, bikin kacau — lalu taklukkan hati mereka!\n\nTankabai! Pertokoan Era Showa adalah game simulator dagang berbasis cerita dan pilihan, berlatar pertokoan Jepang yang hangat di era Showa (tahun 1950–60-an). Kamu berperan sebagai Makoto, pedagang keliling yang pandai bicara tapi berhati lembut. Buka lapak kaki lima, hadapi pembeli dan keributan yang datang silih berganti, lalu pilih satu dari tiga rayuan jualan di setiap babak.\n\n■ Pilih jurus jualanmu\nSetiap rayuan punya jenis: Bualan, Cerdik, Jujur, Rayuan, atau Bantu. Pilihanmu mengubah empat nilai: Omzet, Tawa, Hati, dan Onar. Bualan bisa bikin laris dan penonton tertawa, tapi membual terus-menerus bikin kamu kebablasan dan onar pun menumpuk!\n\n■ Momentum dan ikatan\nBikin orang tertawa untuk mengumpulkan Momentum dan menaikkan omzet. Pertemuan di babak awal bisa berbuah di babak berikutnya — kebaikan kecil bisa kembali dengan cara tak terduga.\n\n■ Buku Langganan\nSetiap pembeli punya rayuan yang disukai dan dibenci. Saat rayuanmu sangat cocok atau meleset, seleranya tercatat di Buku Langganan, dan pilihanmu akan ditandai di lain waktu.\n\n■ Belanja stok sebelum buka\nPilih maksimal tiga barang sesuai modal. Permen mint pelangi, obeng serbaguna, kipas kertas washi... setiap barang membantu rayuan atau pembeli yang berbeda.\n\n■ Perjalanan melintasi 10 kota\nDari pertokoan Hiyori-cho, singgahi pelabuhan nelayan, kota pemandian air panas, celah gunung, kota kastel, pasar pagi bersalju, kota tambang, kawasan mahasiswa, hingga pulau kecil — secara berurutan menuju babak puncak. Nama baik dan ikatanmu terbawa ke kota berikutnya.\n\n■ Isi game\n・98 adegan percakapan\n・30 tokoh yang penuh warna\n・10 kota dengan suasana masing-masing\n・5 akhir cerita harian, dengan variasi khas tiap kota\n・5 akhir perjalanan\n・Bisa dimainkan dalam bahasa Jepang, Indonesia, dan banyak bahasa lainnya\n\nCocok untuk kamu yang suka game cerita santai, simulator toko, komedi, dan nuansa retro Jepang. Cukup beberapa menit untuk satu hari dagang — pas dimainkan di sela waktu luang.\n\nKarya ini adalah karya orisinal. Semua tokoh dan dialog adalah fiksi.\nAplikasi ini mengandung iklan.",
+      "screenshotCaptions": [
+        "Laris manis! Pembeli tertawa puas",
+        "Pilih 1 dari 3 jurus jualan",
+        "Keliling 10 kota menuju babak puncak",
+        "Kota baru, tokoh-tokoh unik dan kocak",
+        "Belanja stok dulu sebelum buka lapak",
+        "Raih akhir cerita dan gelar pedagang",
+        "Buku langganan & koleksi akhir cerita",
+        "Komedi dagang retro ala Jepang era Showa"
+      ]
+    },
+    "ru-RU": {
+      "title": "Уличный торговец: Япония",
+      "shortDescription": "Ретро-симулятор уличного торговца в Японии: выбирай слова, продавай и смеши",
+      "fullDescription": "Добро пожаловать на торговую улицу Японии 1950–60-х! «Уличный торговец: Япония» — ретро-комедия с выбором, где всё решают ваши слова.\n\nВы — Макото Казама, бродячий торговец с бойким языком и мягким сердцем. Разложите товар на лотке, дождитесь покупателя — и уговорите его купить. В каждом действии появляется новый гость или случается переполох, а вы выбираете один из трёх подходов: байка, острота, честность, лесть или помощь. Каждый выбор меняет четыре показателя — Выручку, Смех, Душу и Скандал.\n\nЧТО ВАС ЖДЁТ\n• 98 коротких комедийных сцен с остроумными диалогами\n• 30 ярких персонажей: торгующаяся тётушка, упрямый часовщик, строгий постовой, сосед-соперник и многие другие\n• 10 городов: торговая улица, рыбацкая гавань, курорт с горячими источниками, горный перевал, замковый город, снежный утренний рынок, шахтёрский посёлок, студенческий квартал, остров и другие\n• Путешествие по всем 10 городам по порядку — до большого финала\n• 5 концовок дня с вариантами для каждого города и 5 концовок путешествия\n• Кураж: рассмешите публику — и продажи пойдут в гору. Но если увлечься байками, начнётся переполох!\n• Книга завсегдатаев: запоминайте, какие подходы любит и не любит каждый покупатель\n• Закупка товара перед открытием лавки: выберите до трёх товаров в пределах бюджета\n• Связи между персонажами: прошлые встречи аукаются в следующих сценах\n• Звания и коллекция концовок в гроссбухе\n\nКОРОТКИЕ СЕССИИ\nОдин торговый день — всего пять действий. Удобно играть в дороге или в перерыве. Тёплый юмор, ретро-атмосфера эпохи Сёва и игра слов, адаптированная на русский язык.\n\nПродавайте, смешите, попадайте впросак — и покоряйте сердца. Станете ли вы легендой баек, любимцем публики или желанным гостем в каждом городе?\n\nИгра доступна на японском, русском и многих других языках.\n\nЭто оригинальное произведение. Все персонажи и события вымышлены. Приложение содержит рекламу.",
+      "screenshotCaptions": [
+        "Хит! Покупатели в восторге",
+        "Уговори покупателя: выбери из трёх",
+        "Путь торговца: 10 городов Японии",
+        "В каждом городе — свои чудаки",
+        "Закупи товар и открывай лавку",
+        "Финал истории и звание торговца",
+        "Книга завсегдатаев и коллекция концовок",
+        "Ретро-комедия о торговой улице Японии"
+      ]
+    },
+    "vi": {
+      "title": "Người bán rong: Nhật Bản",
+      "shortDescription": "Game bán hàng hài hước theo lựa chọn: làm người bán rong ở phố chợ Nhật Bản xưa.",
+      "fullDescription": "Bán hàng, chọc cười, lỡ lời — rồi lấy lòng khách bằng cả tấm chân tình!\n\n“Người bán rong: Nhật Bản” là game hài hước dạng truyện theo lựa chọn, lấy bối cảnh phố chợ Nhật Bản thời Showa những năm 1950–60. Bạn vào vai Makoto, một người bán rong dẻo miệng nhưng mềm lòng, bày sạp và rao hàng cho đủ kiểu khách: bà vua mặc cả, ông thợ đồng hồ cứng đầu, cậu bé tinh ranh, anh chủ sạp đối thủ, viên cảnh sát khu vực nghiêm khắc…\n\n■ Chọn 1 trong 3 cách chào hàng\nMỗi màn, một vị khách hoặc một vụ lùm xùm xuất hiện. Hãy chọn một trong ba lời rao: Chém gió, Lanh trí, Thật thà, Nịnh khéo hay Giúp đỡ. Mỗi lựa chọn làm thay đổi bốn chỉ số: Doanh thu, Tiếng cười, Tình người và Rắc rối.\n\n■ Khí thế và những mối duyên\nGây cười để tích Khí thế và bán đắt hơn — nhưng chém gió quá đà là náo loạn cả phố! Những người bạn gặp có thể quay lại ở màn sau, và việc tốt hôm trước có khi được đền đáp hôm nay.\n\n■ Sổ khách quen\nMỗi vị khách có kiểu chào hàng họ mê và ghét. Khi trúng ý hay trật ý, điều đó được ghi vào sổ khách quen để lần sau bạn rao cho khéo.\n\n■ Nhập hàng trước giờ mở sạp\nChọn tối đa 3 món trong ngân sách: kẹo bạc hà cầu vồng, cái mở-gì-cũng-được, mèo vẫy may mắn… Mỗi món hợp với kiểu chào hàng hoặc vị khách khác nhau.\n\n■ Hành trình qua 10 thị trấn\nTừ phố chợ Hiyori-cho, cảng cá, suối nước nóng, trạm trà trên đèo, thành trấn, chợ sáng xứ tuyết, phố mỏ, phố sinh viên cho tới hòn đảo nhỏ — ghé thăm 10 thị trấn theo thứ tự để tới màn đại kết. Mỗi nơi có những nhân vật đầy màu sắc riêng.\n\n■ Nhiều kết thúc để sưu tầm\nSự cân bằng giữa các chỉ số quyết định kết thúc của ngày bán hàng và danh hiệu bạn nhận được. Có 5 kết thúc trong ngày với biến thể riêng cho từng thị trấn, cùng 5 kết thúc hành trình.\n\n■ Nội dung\n・98 cảnh hội thoại\n・30 nhân vật\n・10 thị trấn\n・5 kết thúc trong ngày (có biến thể theo thị trấn) và 5 kết thúc hành trình\n・Hỗ trợ tiếng Nhật, tiếng Việt và nhiều ngôn ngữ khác\n\nHãy cùng Makoto mang tiếng cười và tình người tới khắp các phố chợ xưa!\n\n※ Đây là tác phẩm gốc. Mọi nhân vật đều là hư cấu.\n※ Ứng dụng có chứa quảng cáo.",
+      "screenshotCaptions": [
+        "“Đỉnh quá!” – Khách mê lời rao",
+        "Chọn 1 trong 3 cách chào hàng",
+        "Rong ruổi 10 thị trấn tới hồi kết",
+        "Phố mới, dàn nhân vật mới",
+        "Nhập hàng trước giờ mở sạp",
+        "Mở khóa kết thúc, nhận danh hiệu",
+        "Sổ khách quen & bộ sưu tập kết thúc",
+        "Game bán hàng hài hước Nhật Bản xưa"
+      ]
+    },
+    "tr-TR": {
+      "title": "Seyyar Satıcı: Japonya",
+      "shortDescription": "Seyyar satıcı ol, teklifini seç, güldür! Retro Japonya'da komik hikaye oyunu.",
+      "fullDescription": "1950'ler-60'ların Japonyası, Showa dönemi. Tanıdık yüzlerle dolu eski usul bir çarşıda tezgahını kuruyorsun. Sen Makoto'sun: dili tatlı ama kalbi yumuşak, dertte olanın yanından geçip gidemeyen gezgin bir seyyar satıcı.\n\nSat, güldür, çuvalla — ve gönülleri kazan!\n\n■ Nasıl oynanır?\nHer perdede karşına bir müşteri ya da bir olay çıkar. Üç satış teklifinden birini seç: Palavra, Nükte, Dürüstlük, Pohpoh ya da Yardım. Her seçim dört göstergeyi değiştirir: Satış, Kahkaha, Gönül ve Bela. Beş perdenin sonunda bu dengeye göre günün sonu belirlenir.\n\n■ Seçimli komedi hikayesi\n• 98 sahne, 30 karakter: pazarlıkçı teyzeler, inatçı bir saatçi, rakip tezgahçı, keskin gözlü mahalle çocuğu, mahalle polisi ve daha niceleri\n• Kahkaha topladıkça Coşku artar ve palavra satışlarını büyütür — ama coşku doluyken bir palavra daha atarsan ortalık karışır!\n• Karakterler arasındaki bağlar: bir perdedeki iyilik ya da yaramazlık sonraki perdede karşına çıkar\n• Müdavim Defteri: her müşterinin sevdiği ve sevmediği teklifleri keşfet, bir dahaki sefere avantajı kullan\n\n■ Tezgah ve mal yönetimi\nAçılıştan önce bütçen dahilinde en fazla 3 mal seç. Gökkuşağı nane şekeri, her şeyi açan alet, uğurlu kedi biblosu... Her mal farklı tekliflere ya da müşterilere yarar. Doğru malı doğru kasabaya götür!\n\n■ 10 kasabalık yolculuk\nBalıkçı limanı, buharı tüten kaplıca kasabası, dağ geçidindeki çay hanı, kale kasabası, karlı sabah pazarı, panayır kasabası, maden kasabası, öğrenci mahallesi ve vapurla gidilen küçük bir ada. Kasabaları sırayla gez, şöhretini ve bağlarını bir sonrakine taşı, büyük finale ulaş. Her kasabanın kendine özgü renkli karakterleri ve hikayeleri var. Bir kasabaya ikinci kez gittiğinde seni hatırlayanlar yeni sahnelerle bekler.\n\n■ Toplanacak sonlar\n• Her kasabaya özgü varyasyonlarıyla 5 günlük son\n• 5 yolculuk sonu\n• Her sonda kazanılan bir unvan\n• Kayıt defterinde en iyi satışların, gezdiğin kasabalar ve topladığın sonlar\n\nKısa, esprili diyaloglar ve sıcacık retro bir atmosfer. Birkaç dakikada bir gün oynanır; bir sonraki seçimde ne olacağını merak edeceksin. Esnaf hikayeleri, satıcı oyunları, seçimli hikaye oyunları ve retro Japonya sevenler için.\n\nTürkçe, Japonca ve daha birçok dilde oynanabilir.\n\n※ Bu oyun özgün bir eserdir. Tüm karakterler hayal ürünüdür.\n※ Uygulama reklam içerir.",
+      "screenshotCaptions": [
+        "“Bayıldım!” Satışlar patladı!",
+        "Her müşteriye 3 teklif: seçim senin",
+        "10 kasabalık yolculuk, büyük final",
+        "Her kasabada renkli yeni karakterler",
+        "Tezgahı açmadan önce malını seç",
+        "Hikayeyi bitir, unvanını kazan",
+        "Müdavim defteri ve son koleksiyonu",
+        "Retro Japon çarşısında komedi"
+      ]
+    },
+    "th": {
+      "title": "พ่อค้าแผงลอย: ญี่ปุ่น",
+      "shortDescription": "เกมขายของย้อนยุคญี่ปุ่น เลือกลีลาขาย เรียกเสียงฮา ชนะใจลูกค้าด้วยน้ำใจ",
+      "fullDescription": "ขายของ เรียกเสียงฮา พลาดบ้าง แล้วชนะใจคนด้วยน้ำใจ!\n\n“พ่อค้าแผงลอย: ญี่ปุ่น” คือเกมเนื้อเรื่องแนวคอมเมดี้แบบเลือกทาง ที่พาคุณย้อนไปยังย่านการค้าญี่ปุ่นยุคโชวะ (ราวทศวรรษ 1950–60) คุณจะได้เป็นมาโคโตะ พ่อค้าเร่ปากหวานแต่ใจอ่อน ผู้ตั้งแผงลอยริมถนนและขายของด้วยลีลาพูดจาแบบพ่อค้าสมัยก่อน\n\n■ วิธีเล่น\nในแต่ละองก์ จะมีลูกค้าหรือเรื่องวุ่นวายโผล่มาหาแผงของคุณ เลือกหนึ่งในสามลีลาขาย แล้วดูว่าเรื่องจะพลิกไปทางไหน ลีลาที่เลือกจะเปลี่ยนค่าทั้งสี่: ยอดขาย ฮา น้ำใจ และวุ่นวาย\nลีลาขายมีห้าแบบ: โม้ ไหวพริบ จริงใจ ประจบ และช่วยเหลือ บางแบบขายได้เยอะแต่เรื่องวุ่นตามมา บางแบบอาจเสียยอดขายแต่ได้ใจคนไปเต็มๆ\n\n■ ระบบที่ทำให้เล่นสนุก\n・แรงส่ง: เรียกเสียงฮาได้ต่อเนื่องจะสะสมแรงส่ง เพิ่มยอดขายจากการโม้ แต่ถ้าโม้ตอนแรงส่งเต็มก็โกลาหลได้\n・สายสัมพันธ์: การพบกันในองก์ก่อนอาจย้อนกลับมาเป็นผลดีหรือผลร้ายในองก์หลัง\n・สมุดขาประจำ: ลูกค้าแต่ละคนมีลีลาที่ชอบและไม่ชอบ จดไว้แล้วครั้งหน้าจะรู้ทาง\n・ตุนสินค้า: ก่อนเปิดร้าน เลือกสินค้าตามงบ แต่ละอย่างช่วยลีลาหรือลูกค้าต่างกัน\n\n■ ออกเดินทาง 10 เมือง\nเดินทางค้าขายไปตามลำดับทั้ง 10 เมือง ตั้งแต่ย่านการค้าฮิโยริโจ ท่าเรือชาวประมง เมืองออนเซ็นไอน้ำกรุ่น ร้านชาบนช่องเขา เมืองปราสาท ตลาดเช้าเมืองหิมะ เมืองหอเก่าที่คึกคักด้วยงานออกร้าน เมืองเหมืองถ่านหิน ย่านนักศึกษาบนเนิน ไปจนถึงเกาะเล็กที่ต้องนั่งเรือข้ามฟาก ทุกเมืองมีตัวละครเฉพาะตัวรออยู่ พกชื่อเสียงและสายสัมพันธ์ไปเมืองถัดไป แล้วมุ่งสู่ตอนจบอันยิ่งใหญ่\n\n■ เนื้อหาในเกม\n・98 ฉากสนทนา\n・ตัวละคร 30 คน\n・10 เมือง\n・ตอนจบรายวัน 5 แบบ พร้อมเวอร์ชันเฉพาะของแต่ละเมือง\n・ตอนจบการเดินทาง 5 แบบ\n・สะสมตอนจบและฉายาในสมุดบัญชี\n・รองรับภาษาไทย ภาษาญี่ปุ่น และอีกหลายภาษา\n\nบทพูดสั้น กระชับ เต็มไปด้วยมุกตลกและความอบอุ่นแบบย้อนยุค เล่นสั้นๆ วันละไม่กี่นาทีก็สนุก เหมาะสำหรับคนที่ชอบเกมขายของ เกมร้านค้า เกมเนื้อเรื่องแบบเลือกทาง และบรรยากาศญี่ปุ่นยุคเก่า\n\n※ เกมนี้เป็นผลงานต้นฉบับ ตัวละครทั้งหมดเป็นเรื่องสมมติ\n※ แอปนี้มีโฆษณา",
+      "screenshotCaptions": [
+        "ขายปังสุดๆ! ลูกค้าฮาลั่นทั้งร้าน",
+        "เลือก 1 ใน 3 ลีลาขาย มัดใจลูกค้า",
+        "พ่อค้าเร่ตะลุย 10 เมือง สู่ตอนจบใหญ่",
+        "ทุกเมืองมีตัวละครสีสันจัดจ้านรออยู่",
+        "ตุนสินค้าก่อนเปิดร้าน",
+        "เกมหลายตอนจบ พร้อมฉายาประจำตัว",
+        "สมุดขาประจำ และตอนจบที่สะสมไว้",
+        "เกมตลกย้อนยุค ย่านการค้าญี่ปุ่นยุคโชวะ"
+      ]
+    },
+    "ar": {
+      "title": "البائع المتجول: اليابان",
+      "shortDescription": "لعبة قصة واختيارات كوميدية: كن بائعًا متجولًا في سوق ياباني من زمن شووا",
+      "fullDescription": "مرحبًا بك في سوق ياباني من زمن شووا، في خمسينيات وستينيات القرن الماضي!\n\nأنت ماكوتو، بائع متجول حلو اللسان وطيب القلب، تنصب بسطتك في الشوارع التجارية وتحاول أن تبيع بضاعتك بكلام سريع وطريف. لكن الزبائن ليسوا سهلين: سيدة تساوم على كل ين، وحِرَفيّ عنيد لا يثق بالكلام المعسول، وولد ذكي يكشف كل حيلة، وشرطي صارم يمرّ بدوريته… وجمهور من المتفرجين يصفّق للنكتة الذكية ويسخر ممن يبالغ.\n\n■ طريقة اللعب\nفي كل فصل يأتيك زبون أو موقف طريف، وتختار واحدًا من ثلاثة عروض كلام، ولكل عرض نوعه: المبالغة، أو البديهة، أو الصدق، أو التملّق، أو المساعدة. كل اختيار يغيّر أربعة مؤشرات: المبيعات، والضحك، والطيبة، والمشاكل. خمسة فصول في اليوم، وفي النهاية يحدد توازن هذه المؤشرات نهاية يومك.\n\n■ أنظمة ممتعة\n• الزخم: أضحِك الناس ليرتفع زخمك وتزيد مبيعاتك… لكن إن بالغت كثيرًا تحوّل الأمر إلى فوضى عارمة!\n• دفتر الزبائن: لكل زبون أساليب يحبها وأخرى يكرهها، تُدوَّن في دفترك كلما اكتشفتها.\n• الصِّلات: لقاءات اليوم قد تعود في فصول لاحقة بمشاهد جديدة.\n• تجهيز البضاعة: اختر بضاعتك قبل فتح البسطة، فكل صنف يفيد مع زبائن أو أساليب مختلفة.\n\n■ رحلة عبر 10 بلدات\nانطلق في رحلة تزور فيها عشر بلدات بالترتيب: ميناء صيادين، وبلدة ينابيع حارة، واستراحة على ممر جبلي، ومدينة قلعة، وسوق صباحي مثلج، وبلدة مناجم، وحيّ طلابي، وجزيرة صغيرة… لكل بلدة شخصياتها الطريفة ومواقفها الخاصة. احمل سمعتك وصداقاتك من بلدة إلى أخرى حتى الختام الكبير.\n\n■ محتوى اللعبة\n• 98 مشهدًا قصصيًا\n• 30 شخصية\n• 10 بلدات\n• 5 نهايات يومية مع تنويعات خاصة بكل بلدة\n• 5 نهايات للرحلة\n• متوفرة باللغة العربية واليابانية ولغات أخرى كثيرة\n\nقصص قصيرة، وضحك دافئ، وأجواء يابانية قديمة. هل ستصبح البائع الذي يُستقبل بالترحاب في كل مكان، أم البائع الذي يسبقه صخبه إلى كل بلدة؟\n\n* هذه اللعبة عمل أصلي، وجميع الشخصيات من نسج الخيال.\n* يحتوي التطبيق على إعلانات.",
+      "screenshotCaptions": [
+        "نجاح باهر! الزبون يضحك ويشتري",
+        "اختر كلامك من ثلاثة خيارات لكل زبون",
+        "رحلة عبر 10 بلدات حتى الختام الكبير",
+        "بلدة جديدة وشخصيات طريفة في كل محطة",
+        "جهّز بضاعة متجرك قبل فتح البسطة",
+        "نهاية القصة ولقب جديد تستحقه",
+        "دفتر الزبائن وأذواقهم والنهايات التي جمعتها",
+        "كوميديا بائع متجول في سوق ياباني قديم"
+      ]
+    }
+  }
+}

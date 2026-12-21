@@ -113,16 +113,16 @@
   }
 
   function typeList(types) {
-    return types.map(function (x) { return t("type." + x); }).join(I18n.lang === "ja" ? "・" : ", ");
+    return types.map(function (x) { return t("type." + x); }).join(t("sep.list"));
   }
 
   function knownParts(charId) {
     const k = loadRegulars()[charId];
-    const colon = I18n.lang === "ja" ? "：" : ": ";
+    const colon = t("sep.colon");
     const parts = [];
     if (k.likes.length) parts.push(t("records.likes") + colon + typeList(k.likes));
     if (k.dislikes.length) parts.push(t("records.dislikes") + colon + typeList(k.dislikes));
-    return parts.join(I18n.lang === "ja" ? "／" : " / ");
+    return parts.join(t("sep.slash"));
   }
 
   function knownLine(charId) {
@@ -160,7 +160,7 @@
   // ---------- 共通 ----------
 
   function formatNumber(n) {
-    return n.toLocaleString(I18n.lang === "ja" ? "ja-JP" : "en-US");
+    return n.toLocaleString("en-US") /* 桁区切りはどの言語でも 1,234 */;
   }
 
   function money(n) {
@@ -265,7 +265,7 @@
     $("hud-goods").textContent = (state.goods || []).map(function (id) {
       const g = goodText(id);
       return g.icon + " " + g.name;
-    }).join(I18n.lang === "ja" ? "　" : "  ");
+    }).join(t("sep.space"));
     const m = state.momentum || 0;
     const max = L.MOMENTUM.max;
     $("momentum-pips").textContent = "●".repeat(m) + "○".repeat(max - m);
@@ -291,7 +291,7 @@
     $("char-name").textContent = who.name;
     $("char-role").textContent = who.role;
     const known = knownLine(event.character);
-    $("char-trait").textContent = t("play.trait", { t: who.hint }) + (known ? (I18n.lang === "ja" ? "　" : " ") + known : "");
+    $("char-trait").textContent = t("play.trait", { t: who.hint }) + (known ? t("sep.space") + known : "");
     const book = loadRegulars()[event.character];
     $("dialogue").textContent = text.dialogue;
 
@@ -385,7 +385,7 @@
     if (outcome.echoTie) notes.push(t("play.echo", { text: eventText(event).echo }));
     if (outcome.newTies.length) notes.push(t("play.tie"));
     if (outcome.goodsUsed.length) {
-      notes.push(t("play.goods", { names: outcome.goodsUsed.map(function (id) { return goodText(id).name; }).join(I18n.lang === "ja" ? "・" : ", ") }));
+      notes.push(t("play.goods", { names: outcome.goodsUsed.map(function (id) { return goodText(id).name; }).join(t("sep.list")) }));
     }
     if (outcome.busted) notes.push(t("play.bust"));
     else if (outcome.cashOut > 0) notes.push(t("play.cashOut", { amount: money(outcome.cashOut) }));
@@ -398,7 +398,7 @@
     if (outcome.affinity === "like") notes.push(t("play.like", { name: who.name }));
     if (outcome.affinity === "dislike") notes.push(t("play.dislike", { name: who.name }));
     if (outcome.overheated) notes.push(t("play.overheat"));
-    $("reaction-note").textContent = notes.join(I18n.lang === "ja" ? "　" : " ");
+    $("reaction-note").textContent = notes.join(t("sep.space"));
 
     const d = outcome.deltas;
     const list = $("reaction-deltas");
@@ -1135,9 +1135,9 @@
 
   function init() {
     I18n.apply();
-    document.querySelectorAll("[data-lang]").forEach(function (b) {
-      b.addEventListener("click", function () { I18n.setLang(b.dataset.lang); });
-    });
+    const langSelect = $("lang-select");
+    I18n.fillMenu(langSelect);
+    langSelect.addEventListener("change", function () { I18n.setLang(langSelect.value); });
     I18n.onChange(syncMuteButton);
     I18n.onChange(syncKicker);
     syncKicker();

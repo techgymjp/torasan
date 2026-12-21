@@ -6,7 +6,7 @@ const root = path.join(__dirname, '..');
 const out = path.join(root, 'www');
 const ITEMS = [
   'index.html', 'styles.css', 'icon.svg', 'i18n.js',
-  'data', 'logic.js', 'portrait.js', 'audio.js', 'ads.js', 'ads-config.js', 'build-info.js', 'game.js',
+  'data', 'lang', 'logic.js', 'portrait.js', 'audio.js', 'ads.js', 'ads-config.js', 'build-info.js', 'game.js',
 ];
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out);
@@ -34,12 +34,14 @@ if (mode === 'production') {
 }
 // アプリ（Android / iOS）向けのビルドでは、Web 版だけのもの（他ストアへのリンクなど）を取り除く。
 // 隠すのではなく、アプリに同梱するファイルから消す（App Store の Guideline 5.6 対策）。
-// 印：HTML は <!-- web-only:start --> 〜 <!-- web-only:end -->、JS は // web-only:start 〜 // web-only:end
+// 印：HTML は <!-- web-only:start --> 〜 <!-- web-only:end -->。言語ファイル（lang/*.js）では "store." で始まる文言がそれにあたる
 if (process.env.APP_BUILD === '1') {
-  const blocks = /[ \t]*(?:<!--\s*web-only:start[\s\S]*?<!--\s*web-only:end\s*-->|\/\/\s*web-only:start[\s\S]*?\/\/\s*web-only:end)[ \t]*\r?\n?/g;
-  for (const file of ['index.html', 'i18n.js']) {
-    const p = path.join(out, file);
-    fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(blocks, ''));
+  const blocks = /[ \t]*<!--\s*web-only:start[\s\S]*?<!--\s*web-only:end\s*-->[ \t]*\r?\n?/g;
+  const indexPath = path.join(out, 'index.html');
+  fs.writeFileSync(indexPath, fs.readFileSync(indexPath, 'utf8').replace(blocks, ''));
+  for (const file of fs.readdirSync(path.join(out, 'lang'))) {
+    const p = path.join(out, 'lang', file);
+    fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace(/^[ \t]*"store\.[^"]+": .*,\r?\n/gm, ''));
   }
   // 取り残しがあればビルドを止める
   const leftovers = [];
@@ -47,9 +49,9 @@ if (process.env.APP_BUILD === '1') {
     const p = path.join(dir, e.name);
     if (e.isDirectory()) return walk(p);
     const text = fs.readFileSync(p, 'utf8');
-    // 画面に出る文言は index.html と i18n.js にある（ほかのファイルのコメントにある「Google Play」は対象外）
-    const words = ['web-only', 'play.google.com', 'apps.apple.com'];
-    if (['index.html', 'i18n.js'].includes(e.name)) words.push('Google Play', 'App Store');
+    // 画面に出る文言は index.html と lang/*.js にある（ほかのファイルのコメントにある「Google Play」は対象外）
+    const words = ['web-only', 'play.google.com', 'apps.apple.com', '"store.'];
+    if (e.name === 'index.html' || path.basename(dir) === 'lang') words.push('Google Play', 'App Store');
     for (const word of words) {
       if (text.includes(word)) leftovers.push(`${path.relative(out, p)}: ${word}`);
     }

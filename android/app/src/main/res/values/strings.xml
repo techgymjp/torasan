@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">啖呵売！昭和人情商店街</string>
-    <string name="title_activity_main">啖呵売！昭和人情商店街</string>
+    <string name="app_name">Street Vendor Sim</string>
+    <string name="title_activity_main">Street Vendor Simulator: Japan</string>
     <string name="package_name">jp.techgym.torasan</string>
     <string name="custom_url_scheme">jp.techgym.torasan</string>
     <!-- Google AdMob のアプリ ID -->
