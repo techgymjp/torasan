@@ -1,0 +1,70 @@
+name: Web (GitHub Pages)
+
+# Web 版を GitHub Pages で公開する（https://techgymjp.github.io/torasan/）。
+# 既定ブランチに push するたびに、Web 版のファイル（www/）を作って公開し直す
+on:
+  push:
+    branches:
+      - claude/youthful-euler-yasggd   # 既定ブランチ
+    paths:
+      - '*.html'
+      - '*.css'
+      - '*.js'
+      - 'icon.svg'
+      - 'data/**'
+      - 'lang/**'
+      - 'scripts/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# 公開は 1 つずつ。途中の公開は取り消さない
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies and run tests
+        run: |
+          npm ci
+          npm test
+
+      # Web 版の組み立て（APP_BUILD を付けないので、Google Play へのリンクも入る）
+      - name: Build the web version
+        run: |
+          npm run build
+          touch www/.nojekyll
+
+      # Pages の公開元が「GitHub Actions」になっていないと、ここで止まる（Settings → Pages で設定）
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: www
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

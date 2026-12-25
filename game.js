@@ -28,7 +28,8 @@
   const JOURNEY_KEY = "tankabai.journey.v1"; // 旅の途中経過（町を終えるたびに保存し、続きから再開できる）
   const RECENT_MAX = 10; // 最近のプレイで出たイベントを、これだけ覚えて出にくくする
   const FX_DURATION = 1200;
-  const SHARE_URL = "https://techgym.jp/column/claude-code-game-tankabai/";
+  const SHARE_URL = "https://techgymjp.github.io/torasan/"; // Web 版（GitHub Pages）
+  const SHARE_TAG = "techgym";                              // どの言語の共有文にも付けるハッシュタグ
 
   const $ = function (id) { return document.getElementById(id); };
 
@@ -631,16 +632,25 @@
 
   let shareData = null;
 
+  // ゲームのハッシュタグと #techgym（同じものは 1 回だけ）
+  function shareTags() {
+    const tags = [t("share.hashtag"), SHARE_TAG].filter(function (x) { return x; });
+    return tags.filter(function (x, i) { return tags.indexOf(x) === i; });
+  }
+
   function setupShare(text) {
     const enc = encodeURIComponent;
+    const tags = shareTags();
+    // X は hashtags パラメーターで付ける。LINE と端末の共有メニューは、本文の末尾に付ける
+    const tagged = text + " " + tags.map(function (x) { return "#" + x; }).join(" ");
     $("share-x").href = "https://twitter.com/intent/tweet?text=" + enc(text) +
-      "&url=" + enc(SHARE_URL) + "&hashtags=" + enc(t("share.hashtag"));
+      "&url=" + enc(SHARE_URL) + "&hashtags=" + enc(tags.join(","));
     $("share-facebook").href = "https://www.facebook.com/sharer/sharer.php?u=" + enc(SHARE_URL);
     $("share-line").href = "https://social-plugins.line.me/lineit/share?url=" + enc(SHARE_URL) +
-      "&text=" + enc(text);
+      "&text=" + enc(tagged);
     $("share-native").hidden = !plugin("Share") && typeof navigator.share !== "function";
     $("share-status").textContent = "";
-    shareData = { title: t("share.title"), text: text, url: SHARE_URL };
+    shareData = { title: t("share.title"), text: tagged, url: SHARE_URL };
   }
 
   function shareNative() {

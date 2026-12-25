@@ -113,7 +113,8 @@ scripts/            Android に同梱する Web ファイルを www/ にまと�
 
 結果画面の「結果をシェアする」から、X・Facebook・LINE への投稿と URL のコピーができます。スマホなど Web Share API に対応した端末では「シェア」ボタンも表示され、端末の共有メニューを開きます。
 
-- シェアする URL：https://techgym.jp/column/claude-code-game-tankabai/ （`game.js` の `SHARE_URL`）
+- シェアする URL：Web 版（GitHub Pages）の https://techgymjp.github.io/torasan/ （`game.js` の `SHARE_URL`）
+- ハッシュタグ：その言語のゲームのタグと #techgym（`game.js` の `SHARE_TAG`）。X は hashtags パラメーターで、LINE と端末の共有メニューは本文の末尾に付ける
 - 投稿文：たどり着いた結末・称号・売上（例：『啖呵売！昭和人情商店街』で結末「笑いの名人」にたどり着いた！称号は「笑わせ上手」、売上7,250円。）
 - X ではハッシュタグ「#啖呵売昭和人情商店街」を付けます（`SHARE_HASHTAG`）。Facebook は仕様上、URL のみを共有します。
 
@@ -222,27 +223,10 @@ Android 版と同じ Capacitor のプロジェクトに `ios/` を足して作�
 
 ## Web 版の公開
 
-`vercel.json` で、Vercel が `npm run build` を実行して `www/` を公開するよう設定しています（Android アプリに同梱するのと同じファイルです）。
+Web 版は GitHub Pages で公開します：**https://techgymjp.github.io/torasan/**
 
-Web 版のタイトル画面と遊び方には、Google Play のアプリ（https://play.google.com/store/apps/details?id=jp.techgym.torasan ）へのリンクを出します。アプリの中では「隠す」のではなく、アプリ向けのビルド（`APP_BUILD=1`。`android:sync`・`ios:sync`・`ios:release` と GitHub Actions）で `<!-- web-only:start -->`〜`<!-- web-only:end -->`（JS は `// web-only:start`〜`// web-only:end`）の部分を同梱するファイルから取り除きます。取り残しや他ストアの URL があるとビルドが止まります（App Store の Guideline 5.6「審査中に機能を隠した」対策）。
+- `.github/workflows/pages.yml` が、既定ブランチへの push のたびに `npm run build`（Web 版。Google Play へのリンクも入る）で `www/` を作り、Pages に公開します
+- 初回だけ、リポジトリの Settings → Pages の「Build and deployment」→ Source を「GitHub Actions」にしておく必要があります
+- 以前の Vercel のプロジェクト（`vercel.json`）は消さずに残しています。Google Play・AdMob に登録した URL が Vercel を指している場合に切れないようにするためです。新しい案内には Pages の URL を使います
 
-## テスト
-
-```sh
-npm test
-```
-
-Node.js 18 以上の標準テストランナーで、データ定義、5幕進行、値の範囲、不正操作の無視、相性補正、エンディング判定、全6結末への到達可能性を検証します。
-
-## ライセンス
-
-All rights reserved. 著作権はテックジム株式会社に帰属します。無断での複製・改変・再配布、Web サイトやアプリとしての公開を禁止します。ただし、テックジムの受講生が学習目的で複製・改変することは許可します（商用利用は不可。詳しくは `LICENSE`）。
-Android アプリが使う Capacitor と AdMob プラグインは MIT License、見出しフォントの Dela Gothic One は SIL Open Font License です。
-
-## 権利について
-
-- 主人公・脇役・商店街・商品・会話はすべて独自に制作しています。既存映画の台詞・場面・静止画・ポスター・音楽・ロゴは使用していません。
-- 立ち絵は SVG で自作した図形で、特定の映画人物の外見・衣装を模していません。
-- 音楽・効果音はすべてプログラムで合成したオリジナルで、外部の音源・楽曲は使用していません。
-- 見出しフォントに Google Fonts の「Dela Gothic One」（SIL Open Font License）を読み込みます。読み込めない環境では標準フォントで表示されます。
-- 公式作品との関係を示す名称・表記は使用していません。公式の人物名や作品素材を使う版を作る場合は、公開・収益化の前に権利者への確認が必要です。
+Web 版のタイトル画面と遊び方には、Google Play のアプリ（https://play.google.com/store/apps/details?id=jp.techgym.torasan ）へのリンクを出します。アプリの中では「隠す」のではなく、アプリ向けのビルド（`APP_BUILD=1`。`android:sync`・`ios:sync`・`ios:release` と GitHub Actions）で `<!-- web-only:start -->`〜`<!-- web-only:end -->`の部分と、言語ファイルの `store.` で始まる文言を、同梱するファイルから取り除きます。取り残しや他ストアの URL があるとビルドが止まります（App Store の Guideline 5.6「審査中に機能を隠した」対策）。
